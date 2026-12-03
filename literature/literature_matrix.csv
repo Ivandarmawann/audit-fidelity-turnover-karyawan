@@ -1,0 +1,8 @@
+study,reported_focus,bounded_distinction
+"Pavithran dan Vadivel [5], 2026",Visual SHAP/LIME; Brier score,Mengilustrasikan SHAP/LIME dan menilai skor probabilitas. Tidak melaporkan audit error titik pada kelompok FN→TP.
+"Rai dkk. [6], 2025",Jaccard dan kesamaan peringkat terhadap model seimbang,Ukuran set latih classifier disamakan. Kontrol itu berbeda dari penyamaan jumlah baris untuk fitting surrogate LIME.
+"Schulte dkk. [7], 2024",Penilaian manusia atas penjelasan,Mengelompokkan kasus menurut status prediksi dan memakai penilaian manusia. Tidak melacak perubahan status individu.
+"Bodria dkk. [8], 2023",Fidelity dan stabilitas,Membandingkan fidelity dan stabilitas penjelas tabular. Tidak mengunci kelompok FN→TP atau menyamakan ukuran subset fitting LIME.
+"Von Stackelberg dkk. [9], 2024","False alarm rate, precision, recall",Membandingkan metode pemilihan ambang dan kinerja keputusan. Tidak menilai fidelity LIME.
+"An dkk. [10], 2023",LIME dengan kepentingan fitur dan partial dependence,Mengembangkan varian LIME dengan kepentingan fitur dan partial dependence. Tidak memakai kontrol valid–acak setara pada kelompok transisi.
+"Alalawi [11], 2026","Comprehensiveness, sufficiency, dan stabilitas atribusi",Menguji penghapusan fitur per kategori. Ukuran itu berbeda dari error titik surrogate pada individu yang berpindah status.

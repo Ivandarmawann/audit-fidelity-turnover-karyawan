@@ -1,0 +1,98 @@
+{
+  "recorded_before_new_control_outputs": true,
+  "recorded_utc": "2026-10-12T15:40:28.872181+00:00",
+  "base_pipeline_seeds": [
+    42,
+    17,
+    73,
+    101,
+    2026
+  ],
+  "population": "all 237 positive OOF observations per pipeline seed; same people across seeds",
+  "models": [
+    "native",
+    "smotenc",
+    "class_weight"
+  ],
+  "fitting_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "variants": [
+    "lime_standard",
+    "lime_valid_subset",
+    "lime_random_matched"
+  ],
+  "random_control": {
+    "source": "same original 5000-row LIME fitting neighborhood",
+    "n": "exact valid-subset row count per employee/fitting seed",
+    "keep_original_row": true,
+    "draw": "without replacement from rows 1..4999, sort and prepend original row 0",
+    "random_seed": "stable_seed(pipeline_seed, outer_fold, EmployeeNumber, lime_seed, 90001)",
+    "shared_indices_across_models": true,
+    "ridge_alpha": 1.0,
+    "kernel_unchanged": true,
+    "no_total_kernel_weight_matching": true
+  },
+  "held_out_fidelity": "same independent original 5000-row evaluation neighborhood as base audit; no re-fitting on evaluation",
+  "relative_errors": {
+    "nmae_valid": "weighted MAE / weighted SD of classifier score on valid evaluation neighborhood",
+    "point_error_normalized": "mean seed-wise absolute point error / same weighted SD",
+    "sd_minimum": 1e-06,
+    "small_sd_handling": "missing, no artificial floor"
+  },
+  "score_analysis": {
+    "deltas": "after minus native on the same employee, use 20-seed mean errors",
+    "spearman": "per pipeline seed and treatment; no p-values",
+    "groups": [
+      "all_positive",
+      "FN->TP",
+      "FN->FN",
+      "TP->FN",
+      "TP->TP"
+    ],
+    "minimum_correlation_n": 5,
+    "baseline_probability_bin_edges": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1.000000001
+    ],
+    "bin_analysis_minimum_n": 5,
+    "no_causal_claim": true
+  },
+  "illustrations": {
+    "pipeline_seed": 42,
+    "treatment": "smotenc",
+    "transitions": [
+      "FN->TP",
+      "TP->FN"
+    ],
+    "employee_rule": "closest absolute distance to group median of original standard-LIME mean point-error delta; ties by EmployeeNumber",
+    "lime_visualization": "mean coefficients/intercept across 20 fitting seeds; label averaged surrogate",
+    "report_mean_absolute_error_separately_from_absolute_error_of_mean": true,
+    "inferential_use": false
+  },
+  "aggregation": "mean/SD/range of per-pipeline-seed summaries; empty groups not zero; no independent pooling across repeated employees",
+  "scope": "internal IBM fictional benchmark; classifier training and saved predictions unchanged"
+}

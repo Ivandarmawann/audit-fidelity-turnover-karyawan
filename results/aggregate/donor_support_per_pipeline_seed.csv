@@ -1,0 +1,16 @@
+pipeline_seed,model,n_individuals,n_finite_shap_excess,shap_valid_donor_min,shap_valid_donor_median,shap_near_valid_min,n_finite_lime_excess
+42,class_weight,237,237,3,100.0,1,237
+42,native,237,237,3,100.0,1,237
+42,smotenc,237,237,12,100.0,4,237
+17,class_weight,237,237,1,100.0,1,237
+17,native,237,237,2,100.0,1,237
+17,smotenc,237,237,11,100.0,3,237
+73,class_weight,237,237,9,100.0,1,237
+73,native,237,237,11,100.0,1,237
+73,smotenc,237,237,5,100.0,1,237
+101,class_weight,237,237,15,100.0,4,237
+101,native,237,237,11,100.0,2,237
+101,smotenc,237,237,2,100.0,1,237
+2026,class_weight,237,237,14,100.0,3,237
+2026,native,237,237,2,100.0,0,237
+2026,smotenc,237,237,15,100.0,3,237

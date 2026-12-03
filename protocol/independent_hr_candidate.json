@@ -1,0 +1,19 @@
+{
+  "status": "Candidate reviewed; no external validation performed",
+  "dataset": "Saudi Employee Attrition Dataset",
+  "doi": "10.17632/6z2hty8php.1",
+  "article_doi": "10.1016/j.dib.2025.112242",
+  "url": "https://data.mendeley.com/datasets/6z2hty8php/1",
+  "license": "CC BY 4.0",
+  "outcome": "Retrospective self-report of leaving a previous organization",
+  "suitability": "Possible cross-task protocol replication; not equivalent prospective resignation validation",
+  "prerequisites": [
+    "Use raw data, not globally target-encoded tree version",
+    "Audit measurement timing and label-revealing features",
+    "Fit preprocessing within training folds",
+    "Define new feature schema and validity rules",
+    "Freeze seeds and metrics before any new experimental results",
+    "Report outcome difference and results separately"
+  ],
+  "results_in_current_article": "IBM only"
+}

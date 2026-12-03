@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-14",
+  "status": "Post hoc aggregation of completed LIME controls",
+  "classifier_threshold_for_cohorts": 0.5,
+  "cohorts": "Native-to-target OOF transitions, fixed across surrogate variants",
+  "fitting_variants": [
+    "full 5000",
+    "random matched to valid N",
+    "domain valid"
+  ],
+  "models_and_predictions_unchanged": true,
+  "metrics": "Point E; E/score SD; MAE; NMAE; R2; agreement; repeatability",
+  "reporting": "Seed means, sample SD, range and signs; empty groups missing; paired reference means for relative changes",
+  "claims": "Internal synthetic benchmark; descriptive, no p-values or causal attribution",
+  "operating_point": "Native minus target at each training-selected F2 threshold"
+}

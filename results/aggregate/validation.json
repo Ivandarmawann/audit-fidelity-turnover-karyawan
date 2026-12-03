@@ -1,0 +1,58 @@
+{
+  "status": "verified_complete",
+  "pipeline_seeds": [
+    42,
+    17,
+    73,
+    101,
+    2026
+  ],
+  "same_design_except_pipeline_seed": true,
+  "unique_employees": 1470,
+  "unique_positive_employees": 237,
+  "employee_audits_across_seeds": 1185,
+  "independent_extra_employees": 0,
+  "seed_summary_scope": "descriptive; repeated OOF on the same benchmark",
+  "runs": [
+    {
+      "pipeline_seed": 42,
+      "run_hash": "24b6e9a60890ac4f2478fb06f56ea061f037b174acf2b9c39ad45d6e7a2f879e",
+      "coverage_status": "complete_main",
+      "n_positive_audited": 237,
+      "n_models": 3,
+      "n_lime_seeds": 20
+    },
+    {
+      "pipeline_seed": 17,
+      "run_hash": "b771a905aa304927118a8345ec383e0b9914376aa15a84d905f0a3861554184d",
+      "coverage_status": "complete_main",
+      "n_positive_audited": 237,
+      "n_models": 3,
+      "n_lime_seeds": 20
+    },
+    {
+      "pipeline_seed": 73,
+      "run_hash": "82183ee8163f05f6f2a8d75022c4454da391eeed7d07c35ed1ae20607026cdbd",
+      "coverage_status": "complete_main",
+      "n_positive_audited": 237,
+      "n_models": 3,
+      "n_lime_seeds": 20
+    },
+    {
+      "pipeline_seed": 101,
+      "run_hash": "75cb411690c13a4007591dc220f2c5d6307d7bd18b2241336c2dc41540f48868",
+      "coverage_status": "complete_main",
+      "n_positive_audited": 237,
+      "n_models": 3,
+      "n_lime_seeds": 20
+    },
+    {
+      "pipeline_seed": 2026,
+      "run_hash": "bd76730564a72bb8aaf33379b1eaff15314407e7e6b3008b920967c9488dec6a",
+      "coverage_status": "complete_main",
+      "n_positive_audited": 237,
+      "n_models": 3,
+      "n_lime_seeds": 20
+    }
+  ]
+}

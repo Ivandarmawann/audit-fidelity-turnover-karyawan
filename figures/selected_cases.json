@@ -1,0 +1,26 @@
+[
+  {
+    "pipeline_seed": 42,
+    "treatment": "smotenc",
+    "transition": "FN->TP",
+    "EmployeeNumber": 1319,
+    "outer_fold": 6,
+    "n_group": 48,
+    "group_median_error_delta": 0.0499937072396278,
+    "selected_individual_error_delta": 0.0507795438170433,
+    "distance_to_group_median": 0.0007858365774154955,
+    "rule": "Closest original standard-LIME mean error delta to group median; tie by EmployeeNumber"
+  },
+  {
+    "pipeline_seed": 42,
+    "treatment": "smotenc",
+    "transition": "TP->FN",
+    "EmployeeNumber": 1569,
+    "outer_fold": 5,
+    "n_group": 8,
+    "group_median_error_delta": -0.0794614128768444,
+    "selected_individual_error_delta": -0.0893970251083374,
+    "distance_to_group_median": 0.009935612231493002,
+    "rule": "Closest original standard-LIME mean error delta to group median; tie by EmployeeNumber"
+  }
+]

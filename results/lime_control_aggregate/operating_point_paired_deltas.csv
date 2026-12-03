@@ -1,0 +1,11 @@
+target_model,pipeline_seed,delta_f2_native_minus_target,delta_tp_native_minus_target,delta_fp_native_minus_target,delta_alerts_native_minus_target
+smotenc,42,0.031900916512263455,-1,-85,-86
+smotenc,17,0.036673604916245495,-4,-119,-123
+smotenc,73,0.02189654760524895,4,-25,-21
+smotenc,101,0.019661861603656905,-5,-86,-91
+smotenc,2026,0.02509239447578293,-9,-126,-135
+class_weight,42,0.028387090285530436,-1,-76,-77
+class_weight,17,0.01663021687625299,-4,-68,-72
+class_weight,73,0.021225269248789758,9,13,22
+class_weight,101,0.017701162723433805,4,-14,-10
+class_weight,2026,0.030461724062294304,3,-52,-49

@@ -1,0 +1,103 @@
+{
+  "unique_cases": 19,
+  "person_model_pairs": 39,
+  "checks": {
+    "max_abs_probability": 8.326672684688674e-17,
+    "max_abs_coef": 1.2490009027033011e-15,
+    "max_abs_point_error": 2.978259656255533e-08,
+    "max_abs_shap": 0.0
+  },
+  "python": "3.12.14",
+  "packages": {
+    "xgboost": "3.0.5",
+    "shap": "0.48.0",
+    "lime": "0.2.0.1",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.5.2"
+  },
+  "lime": [
+    {
+      "n_samples": 1000,
+      "point_error": 0.07019010633619002,
+      "abs_change_point_error": 0.03770637297039056,
+      "mean_abs_coefficient_change": 0.010682206804670963,
+      "top5_jaccard_vs_5000": 0.6807234432234431
+    },
+    {
+      "n_samples": 2500,
+      "point_error": 0.07745185643395765,
+      "abs_change_point_error": 0.0328552890643201,
+      "mean_abs_coefficient_change": 0.007806706048200078,
+      "top5_jaccard_vs_5000": 0.7588369963369963
+    },
+    {
+      "n_samples": 5000,
+      "point_error": 0.08077258706192854,
+      "abs_change_point_error": 0.0,
+      "mean_abs_coefficient_change": 0.0,
+      "top5_jaccard_vs_5000": 1.0
+    }
+  ],
+  "shap": [
+    {
+      "background": "100_redraw",
+      "jaccard_top5": 0.8717948717948718,
+      "rho_abs_attribution": 0.9627866120397124
+    },
+    {
+      "background": "50_subset",
+      "jaccard_top5": 0.9316239316239316,
+      "rho_abs_attribution": 0.9755720397638209
+    }
+  ],
+  "control_repeat": [
+    {
+      "model": "class_weight",
+      "repeat": 1,
+      "valid_minus_random": -0.0008513809552728641
+    },
+    {
+      "model": "class_weight",
+      "repeat": 2,
+      "valid_minus_random": -0.009101070429116422
+    },
+    {
+      "model": "class_weight",
+      "repeat": 3,
+      "valid_minus_random": -0.002769736804010591
+    },
+    {
+      "model": "native",
+      "repeat": 1,
+      "valid_minus_random": -0.0025744423368722195
+    },
+    {
+      "model": "native",
+      "repeat": 2,
+      "valid_minus_random": -0.0035727916007948783
+    },
+    {
+      "model": "native",
+      "repeat": 3,
+      "valid_minus_random": -0.0018016376356427707
+    },
+    {
+      "model": "smotenc",
+      "repeat": 1,
+      "valid_minus_random": 0.00970863987372746
+    },
+    {
+      "model": "smotenc",
+      "repeat": 2,
+      "valid_minus_random": 0.006240400684510413
+    },
+    {
+      "model": "smotenc",
+      "repeat": 3,
+      "valid_minus_random": 0.004020219994095015
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "description": "Berkas sumber disalin tanpa perubahan dari dua arsip penelitian penulis; dokumentasi repo dan skrip lihat_hasil ditambahkan pada 3 Desember 2026.",
+  "archives": [
+    {
+      "filename": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "size_bytes": 280116256,
+      "sha256": "27f7151166e20f2861ed17d9c74c6f9e544ca36fb7474775aea1f5c19f73d2cd"
+    },
+    {
+      "filename": "Lampiran_Revisi_RABIT_8859.zip",
+      "size_bytes": 2056984,
+      "sha256": "c8565d6b4585932c5600793056b4e430613278f96053b3e0d047d2685138a26c"
+    }
+  ],
+  "dataset_sha256_per_seed": {
+    "42": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "17": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "73": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "101": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "2026": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659"
+  },
+  "copied_files": [
+    {
+      "path": "Notebook_5_Replikasi_Seed_Audit_SHAP_LIME.ipynb",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/Notebook_5_Replikasi_Seed_Audit_SHAP_LIME.ipynb",
+      "size_bytes": 147964,
+      "sha256": "5cc2848841588197de13dfaf36495e770f9a60ae580658a89dabe45614a01349"
+    },
+    {
+      "path": "Notebook_6_Kontrol_LIME_dan_Analisis_Skor.ipynb",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/Notebook_6_Kontrol_LIME_dan_Analisis_Skor.ipynb",
+      "size_bytes": 184803,
+      "sha256": "6492c206f429b4e95cd33b08aac644ea18302d71d419db73e34b1dda0a8c2c82"
+    },
+    {
+      "path": "results/aggregate/donor_support_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/donor_support_per_pipeline_seed.csv",
+      "size_bytes": 672,
+      "sha256": "5ebd2a75cf3159417ed1d24eaef9488aaa92427007ca3b07888833a1c549a7a4"
+    },
+    {
+      "path": "results/aggregate/explanation_means_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/explanation_means_per_pipeline_seed.csv",
+      "size_bytes": 2364,
+      "sha256": "049dd899af629353e37850f86dbdf07b5a269c6746105c39356caa0a2cbb889e"
+    },
+    {
+      "path": "results/aggregate/paired_deltas_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/paired_deltas_per_pipeline_seed.csv",
+      "size_bytes": 28396,
+      "sha256": "1b1a4a6ac3818a79f1bba66a0227e90317de04326f007cf7d9c047e758c728c6"
+    },
+    {
+      "path": "results/aggregate/paired_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/paired_seed_summary.csv",
+      "size_bytes": 9529,
+      "sha256": "cb1f2d66a4616ffa4d24b7787d656b3c69525190c6259f14a3431e51d7087b9a"
+    },
+    {
+      "path": "results/aggregate/performance_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/performance_per_pipeline_seed.csv",
+      "size_bytes": 8627,
+      "sha256": "bcb58fe137bb1c388194e12b6109d52e24dd179e58761a91abc591af5b72b90d"
+    },
+    {
+      "path": "results/aggregate/performance_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/performance_seed_summary.csv",
+      "size_bytes": 4671,
+      "sha256": "5ec2ecd4090992c93fc18bcb0274c822137ad8f3be0823be6e779f1d2e0f2a64"
+    },
+    {
+      "path": "results/aggregate/transitions_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/transitions_per_pipeline_seed.csv",
+      "size_bytes": 1726,
+      "sha256": "94d2ab9e5ffafd443d9914bd9f19e04ba8d7dff7a2fc80349aa9d0c2fb43625b"
+    },
+    {
+      "path": "results/aggregate/validation.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/aggregate/validation.json",
+      "size_bytes": 1617,
+      "sha256": "382d056b22543cfad68cffa09fbd6f03acb787ee9aa8b682c38c4d5bbb1f2527"
+    },
+    {
+      "path": "Notebook_4_Attrition_SHAP_LIME_10Fold.ipynb",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/Notebook_4_Attrition_SHAP_LIME_10Fold.ipynb",
+      "size_bytes": 140829,
+      "sha256": "8eac5096213f8841549eb2626bbe3d1446311adda67028ba3d600f9844e42be7"
+    },
+    {
+      "path": "code/analysis_core.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/analysis_core.py",
+      "size_bytes": 11631,
+      "sha256": "b8923dd15ad4e704f21d8029945a941cbff995bad2d21c4af8c0eb9f19359902"
+    },
+    {
+      "path": "code/bundle_loader.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/bundle_loader.py",
+      "size_bytes": 3975,
+      "sha256": "2b98f78c4b25d9e5df08d2aa3c9d9655b6964b764478dc7a1db66c94802eca91"
+    },
+    {
+      "path": "code/collect_replications.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/collect_replications.py",
+      "size_bytes": 7558,
+      "sha256": "bbbb9503ce9867400e25ca4384977485d043ba5adfeec588a61382af89d44ca9"
+    },
+    {
+      "path": "code/control_core.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/control_core.py",
+      "size_bytes": 14023,
+      "sha256": "1a6c458319367483a10e0259013dade373ff35ec5977713d0da1eb14cc67d394"
+    },
+    {
+      "path": "code/illustrations.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/illustrations.py",
+      "size_bytes": 5940,
+      "sha256": "ce0fbef9dad34ed3064ceb6a37cff35a6160c88c6cd8931b9970bbf30228d58f"
+    },
+    {
+      "path": "code/saved_results_loader.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/saved_results_loader.py",
+      "size_bytes": 4725,
+      "sha256": "2bb00eb85b965930727eae80a9ce6a4065eaad25a620911f06ab379506671ad1"
+    },
+    {
+      "path": "code/transition_controls.py",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/code/transition_controls.py",
+      "size_bytes": 8615,
+      "sha256": "1aa455ebc8eaac307531626ec3c8756ce91281f129671a01be233951662c56ac"
+    },
+    {
+      "path": "figures/case_feature_contributions.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/illustrations/case_feature_contributions.csv",
+      "size_bytes": 9934,
+      "sha256": "0f3a7d01e484126d9a3d77adbddcf801d4a6a516c07a8ed0b6594bb12903023b"
+    },
+    {
+      "path": "figures/case_prediction_and_surrogate.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/illustrations/case_prediction_and_surrogate.csv",
+      "size_bytes": 696,
+      "sha256": "c09a18c70214b902fed356657b255f587eb7bc9876fa1aeee84ffed07ccc81a7"
+    },
+    {
+      "path": "figures/case_shap_lime.png",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/illustrations/case_shap_lime.png",
+      "size_bytes": 140398,
+      "sha256": "36e14db1811899f355fa90d2c5fd1c06c19fd5f085c7f47a282bb3df6b2b5c3a"
+    },
+    {
+      "path": "figures/selected_cases.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/illustrations/selected_cases.json",
+      "size_bytes": 852,
+      "sha256": "558a88d1ec7c26aeb648b83ba1fdf282646910a5bd5d80d22e44cce0ed1d3032"
+    },
+    {
+      "path": "figures/transition_five_seed_deltas.png",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/illustrations/transition_five_seed_deltas.png",
+      "size_bytes": 107629,
+      "sha256": "ec060c4b9b479964282b91a29d37e742ebf6cc242425d142d158b87a9d4e4f79"
+    },
+    {
+      "path": "results/lime_control_aggregate/baseline_score_bins_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/baseline_score_bins_per_pipeline_seed.csv",
+      "size_bytes": 59145,
+      "sha256": "5a3c9831417814852e8ecad9fefd9e9fa0690740645379ed579d58fd729e9e15"
+    },
+    {
+      "path": "results/lime_control_aggregate/control_contrast_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/control_contrast_seed_summary.csv",
+      "size_bytes": 9223,
+      "sha256": "87da5943098e8352c6e949e1c9900c836d38449feb706d547da4c86be4578320"
+    },
+    {
+      "path": "results/lime_control_aggregate/control_contrasts_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/control_contrasts_per_pipeline_seed.csv",
+      "size_bytes": 31321,
+      "sha256": "c70044713e90959f46d3495b21c402aacf794a078da7a7cf0496124e9e18455b"
+    },
+    {
+      "path": "results/lime_control_aggregate/control_employee_metrics.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/control_employee_metrics.csv",
+      "size_bytes": 3847689,
+      "sha256": "c270b7e3c3f0b371929d741812ba97f65d7d6c1f68da646984878443e8460e36"
+    },
+    {
+      "path": "results/lime_control_aggregate/control_model_means_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/control_model_means_per_pipeline_seed.csv",
+      "size_bytes": 9994,
+      "sha256": "cfcea8e7c874c6ee09750e8a46b6450e41f96a39a73994cdf9be720c16eb5e26"
+    },
+    {
+      "path": "results/lime_control_aggregate/control_model_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/control_model_seed_summary.csv",
+      "size_bytes": 11242,
+      "sha256": "fc795219897a3abb914d47c949fee17a458bc3f1f9e8e518d35509ba0ffc442c"
+    },
+    {
+      "path": "results/lime_control_aggregate/control_selection_audit.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/control_selection_audit.csv",
+      "size_bytes": 8128610,
+      "sha256": "9b6839008a5344a61f0984687adf0e5cb6de154509a9cb7fa93fc504f363d16a"
+    },
+    {
+      "path": "results/lime_control_aggregate/operating_point_paired_deltas.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/operating_point_paired_deltas.csv",
+      "size_bytes": 603,
+      "sha256": "9b28d8092d3861f9f56d591de66e3e97218d85de322009935b0c64b4d2219f40"
+    },
+    {
+      "path": "results/lime_control_aggregate/paired_treatment_changes.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/paired_treatment_changes.csv",
+      "size_bytes": 3445684,
+      "sha256": "8e7f4d6daac177e7e91f45d95e885dc4979609650d4399cab2ba282e61dfe60b"
+    },
+    {
+      "path": "results/lime_control_aggregate/score_bin_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/score_bin_seed_summary.csv",
+      "size_bytes": 10580,
+      "sha256": "0af2d53d9d1b9eac040a3379d2d2d537449264d4cc7d74db13b272ac24c72a82"
+    },
+    {
+      "path": "results/lime_control_aggregate/score_correlation_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/score_correlation_seed_summary.csv",
+      "size_bytes": 5011,
+      "sha256": "228ed03f039cd63790c1ccc1e8d9de73381a74a2f08419bdff46c512745318c8"
+    },
+    {
+      "path": "results/lime_control_aggregate/score_correlations_per_pipeline_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/score_correlations_per_pipeline_seed.csv",
+      "size_bytes": 12574,
+      "sha256": "10f6b0e9c5aa11c2e9c03a2b6751edf6e9629ae388c1f0114cefb257b33a09f6"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_controls_cross_model_per_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_controls_cross_model_per_seed.csv",
+      "size_bytes": 129413,
+      "sha256": "fafe150d9170318954792abe6af906ed21955080acf0260edf73a1a6fdb9f857"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_controls_cross_model_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_controls_cross_model_summary.csv",
+      "size_bytes": 121112,
+      "sha256": "d0e7d62683284bcaa7d21bcc8d9e5024b318b5617a2c179522c2f1cd06f4ab69"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_controls_difference_per_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_controls_difference_per_seed.csv",
+      "size_bytes": 21935,
+      "sha256": "505d262e2f80b6fca1f0406b6ba9d6f4e4dd013de20cbd8f23f944e5445c0aba"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_controls_validation.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_controls_validation.json",
+      "size_bytes": 609,
+      "sha256": "3222372c23c36ff0e5a0434e7a8ec2bb21f768efb1bceb4849e6cdca239e41db"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_controls_within_model_per_seed.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_controls_within_model_per_seed.csv",
+      "size_bytes": 280775,
+      "sha256": "a73fe8b6a941afb35e8c6d73598494f6f67622719486913e532589de1cefb44d"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_controls_within_model_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_controls_within_model_summary.csv",
+      "size_bytes": 259910,
+      "sha256": "922b5716e096f58fd2ec8dde05fdc4d0b1f9dd52462dc9d6d94eb597fd8ec80b"
+    },
+    {
+      "path": "results/lime_control_aggregate/transition_error_seed_summary.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/transition_error_seed_summary.csv",
+      "size_bytes": 30771,
+      "sha256": "2ce607af3fded8637ecc9a61f92a0cffdc4efa96b5577c6f67de921284152b4e"
+    },
+    {
+      "path": "results/lime_control_aggregate/validation.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/lime_control_aggregate/validation.json",
+      "size_bytes": 2118,
+      "sha256": "6c6890dd36dc3beba20c7e0f1bc0ed0bc6ed6ce3fdbcad9ff3bb0e6a52b5e2a3"
+    },
+    {
+      "path": "literature/literature_matrix.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/literature/literature_matrix.csv",
+      "size_bytes": 1356,
+      "sha256": "1a0f7e09b9f67a470cd32ae513933a47fcd543efcc8f66b87eb7737cbb127278"
+    },
+    {
+      "path": "literature/literature_matrix_transition_controls.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/literature/literature_matrix_transition_controls.csv",
+      "size_bytes": 3053,
+      "sha256": "f832a5fcf05cc975614f01ad53bdcaedb21f6114311cef643e45a77cefc5604b"
+    },
+    {
+      "path": "literature/literature_sources.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/literature/literature_sources.json",
+      "size_bytes": 5390,
+      "sha256": "5d1c5bb006422b3913299ec3f2d73ef0aa7e8fce6a24a92ad4283ff8897516ca"
+    },
+    {
+      "path": "protocol/independent_hr_candidate.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/protocol/independent_hr_candidate.json",
+      "size_bytes": 889,
+      "sha256": "f21dfdcaac05fd217652eeacf4abdf6516a18d430cafa80fc3a417f3d748e172"
+    },
+    {
+      "path": "protocol/lime_control_protocol.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/protocol/lime_control_protocol.json",
+      "size_bytes": 2771,
+      "sha256": "f63c6a99028416e93810519a5d9cffb2d928466ccd151667f69f4b9cd142cd5b"
+    },
+    {
+      "path": "protocol/replication_protocol.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/protocol/replication_protocol.json",
+      "size_bytes": 1626,
+      "sha256": "56bf92559db7fdb36f2c320891fe7ef7f3358904795be621fcfc747a79bffe87"
+    },
+    {
+      "path": "protocol/transition_control_aggregation.json",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/protocol/transition_control_aggregation.json",
+      "size_bytes": 732,
+      "sha256": "71c491d861d219b66c787d0e81e020d48ae1c2a72d8d2853cd567be9f3b77b66"
+    },
+    {
+      "path": "requirements.txt",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/requirements.txt",
+      "size_bytes": 161,
+      "sha256": "b3096512031888c25a6b2c9294ba532293519810c3bb2bfe39632ed77c554213"
+    },
+    {
+      "path": "docs/README_Arsip_Penelitian.md",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/README.md",
+      "size_bytes": 13866,
+      "sha256": "51f699a307f6e44b65e2282856aff3113aec843dd41d06ccfc53718248667df2"
+    },
+    {
+      "path": "data/dataset_source.csv",
+      "source_archive": "Paket_Replikasi_Attrition_5Seed_RABIT_8859.zip",
+      "source_member": "Paket_Replikasi_Attrition_5Seed/per_seed/seed_42/dataset_source.csv",
+      "size_bytes": 227977,
+      "sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659"
+    },
+    {
+      "path": "revision/Audit_Background_SHAP.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Audit_Background_SHAP.csv",
+      "size_bytes": 1153,
+      "sha256": "381d9aeea94179179d5debbd9b05aae215df055ba962c2da039150249871d247"
+    },
+    {
+      "path": "revision/Audit_ID_OOF.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Audit_ID_OOF.csv",
+      "size_bytes": 1462,
+      "sha256": "0f257aaa19cb81ef056490abd9349d1f344f38795831030754c74608d232e4c3"
+    },
+    {
+      "path": "revision/Audit_Ukuran_Bobot_LIME.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Audit_Ukuran_Bobot_LIME.csv",
+      "size_bytes": 2829198,
+      "sha256": "aa3b84db31ea576a7e80b2df2e06c8fd74b5cafd1b906766802e9e0685ff183b"
+    },
+    {
+      "path": "revision/Bootstrap_Kondisional_per_Seed.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Bootstrap_Kondisional_per_Seed.csv",
+      "size_bytes": 1137,
+      "sha256": "5418231db0e3b0e937eda68adacb482db92645a4692e0d3e2e93ff567600fad5"
+    },
+    {
+      "path": "revision/Error_dan_Skala_Perturbasi_Valid.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Error_dan_Skala_Perturbasi_Valid.csv",
+      "size_bytes": 1017,
+      "sha256": "399e4858e9345449d9bef2da950cbd260389352f1ae6711f7986dbe13db776bc"
+    },
+    {
+      "path": "revision/Kontrol_Acak_Berulang_Seed42.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Kontrol_Acak_Berulang_Seed42.csv",
+      "size_bytes": 152511,
+      "sha256": "4b306585ade4260a948f747a73a13b8922884daa4a6febd8180c1034a476a3bc"
+    },
+    {
+      "path": "revision/Kontrol_Transisi_Antarmodel_per_Seed.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Kontrol_Transisi_Antarmodel_per_Seed.csv",
+      "size_bytes": 127215,
+      "sha256": "c3625c28e500ede56af9a1c577d6c9e8258ef97cec54f852e36e36344eea877f"
+    },
+    {
+      "path": "revision/Kontrol_Transisi_Valid_Acak_per_Seed.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Kontrol_Transisi_Valid_Acak_per_Seed.csv",
+      "size_bytes": 275642,
+      "sha256": "72d4b5eab76a7a27392664cfd0826177b7a61d8e5ede8d91ab1ce60698ffef95"
+    },
+    {
+      "path": "revision/Korelasi_Alternatif.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Korelasi_Alternatif.csv",
+      "size_bytes": 415,
+      "sha256": "5c41f8cede9e966a1366f62a6882ed9f7fc6bb644512b28308a97b16a50eb15a"
+    },
+    {
+      "path": "revision/Matriks_Rujukan_Tabel_1.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Matriks_Rujukan_Tabel_1.csv",
+      "size_bytes": 1808,
+      "sha256": "62c633109defcc946379be74e6c15348f079fb4135994537b5d9cae5269888e7"
+    },
+    {
+      "path": "revision/Performa_OOF_per_Seed.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Performa_OOF_per_Seed.csv",
+      "size_bytes": 8627,
+      "sha256": "bcb58fe137bb1c388194e12b6109d52e24dd179e58761a91abc591af5b72b90d"
+    },
+    {
+      "path": "revision/Perturbasi_Evaluasi_Valid.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Perturbasi_Evaluasi_Valid.csv",
+      "size_bytes": 86716,
+      "sha256": "3ffb840a1ba46c508511890b3f9bf218dc6550f161a3607c1e5b9da33f133ac8"
+    },
+    {
+      "path": "revision/Prediksi_OOF_101.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Prediksi_OOF_101.csv",
+      "size_bytes": 846197,
+      "sha256": "19c7a65917d5be02d0da413bbf71e44c12f8086bf43db270df422d3238361052"
+    },
+    {
+      "path": "revision/Prediksi_OOF_17.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Prediksi_OOF_17.csv",
+      "size_bytes": 846082,
+      "sha256": "349020d23fd93cbfe0d3839ed4c6d95e2d24ce23aaeb0b6ab1271936cc71ef90"
+    },
+    {
+      "path": "revision/Prediksi_OOF_2026.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Prediksi_OOF_2026.csv",
+      "size_bytes": 846142,
+      "sha256": "757e57480c4088ae076b404faca24d2a8d0ca7d1209d66eef5d13f9d0cc3e01c"
+    },
+    {
+      "path": "revision/Prediksi_OOF_42.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Prediksi_OOF_42.csv",
+      "size_bytes": 845745,
+      "sha256": "44b4384c20d65a4aeb17a46a88692f3e883ac562c78fe4f0719bd83d306977f1"
+    },
+    {
+      "path": "revision/Prediksi_OOF_73.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Prediksi_OOF_73.csv",
+      "size_bytes": 846359,
+      "sha256": "db31e717e518b1c1e73eb4653e0505170f35b337e8c569a47d5dadacd0663ccc"
+    },
+    {
+      "path": "revision/README.md",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "README.md",
+      "size_bytes": 4752,
+      "sha256": "f67b7926184fcca04ec3052dd84ab502d741035a8ae28b48f5ca5efe1f7735c7"
+    },
+    {
+      "path": "revision/Ringkasan_Audit.json",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Ringkasan_Audit.json",
+      "size_bytes": 4528,
+      "sha256": "96ba8845b403ff8c5f1015501b0e48e6a89b288d1098e477714b7d91f6b5642f"
+    },
+    {
+      "path": "revision/Ringkasan_Sensitivitas_Seed42.json",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Ringkasan_Sensitivitas_Seed42.json",
+      "size_bytes": 2461,
+      "sha256": "9af7059c424c33b62d51ca300a9847a0d3ee5f1668f9241ec17003a70e73a3de"
+    },
+    {
+      "path": "revision/Sampel_Sensitivitas_Seed42.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Sampel_Sensitivitas_Seed42.csv",
+      "size_bytes": 322,
+      "sha256": "391655d63d0e6b3bc8c183354c4b29dc345ba3db38b0c36960d7d949c86e0040"
+    },
+    {
+      "path": "revision/Sensitivitas_Anggaran_LIME.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Sensitivitas_Anggaran_LIME.csv",
+      "size_bytes": 197727,
+      "sha256": "48ce56611bcc02d904447f9c3097ed7c6ef04206f526d3ff6ad7c0c1b2a918c6"
+    },
+    {
+      "path": "revision/Sensitivitas_Background_SHAP.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Sensitivitas_Background_SHAP.csv",
+      "size_bytes": 4220,
+      "sha256": "caaf22b2ba7b8d77397db598fed38b8c4d51ef8945fe926fcd971054182696f8"
+    },
+    {
+      "path": "revision/Sensitivitas_SHAP_dan_Signed_Overlap.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Sensitivitas_SHAP_dan_Signed_Overlap.csv",
+      "size_bytes": 16530,
+      "sha256": "3b2c538378b3e657a4497f68496c17f7a6a181a40c40d8a4997d8998c8d66bc9"
+    },
+    {
+      "path": "revision/requirements_sensitivitas.txt",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "requirements_sensitivitas.txt",
+      "size_bytes": 131,
+      "sha256": "762ab1d0e558101524d14bf2aaa0c7012c57404e1104529d886416d3f01f0127"
+    },
+    {
+      "path": "revision/scripts/stats.py",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "scripts/stats.py",
+      "size_bytes": 7942,
+      "sha256": "e599b67010e2c913bd87a74924ab9753ed1713644fe2c24f8e3796485a12ed7c"
+    },
+    {
+      "path": "revision/scripts/sensitivity.py",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "scripts/sensitivity.py",
+      "size_bytes": 9227,
+      "sha256": "eee9f0f82e0bfbb1a8753337478e9e1a93b75fea07cc3afbce8d79e86ad71372"
+    },
+    {
+      "path": "revision/scripts/hybrid.py",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "scripts/hybrid.py",
+      "size_bytes": 2976,
+      "sha256": "4e9e03649fad021eceb3fe937fb6bec631b0ccbb3178f4fbadf48dc5aeecd667"
+    },
+    {
+      "path": "revision/Proporsi_Hybrid_SHAP.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Proporsi_Hybrid_SHAP.csv",
+      "size_bytes": 418742,
+      "sha256": "f1ec6bd1e8a5052677f0c7fd75b0bdf8726a8f7f11d6c7b206eae1c8f830c391"
+    },
+    {
+      "path": "revision/Delta_Anggaran_LIME_Seed42.csv",
+      "source_archive": "Lampiran_Revisi_RABIT_8859.zip",
+      "source_member": "Delta_Anggaran_LIME_Seed42.csv",
+      "size_bytes": 317,
+      "sha256": "dbd3f52f52409a34824faa0d450f3145a0635026140fc1ae844f7f4a168fdf88"
+    }
+  ],
+  "omitted": [
+    "Model tersimpan dan keluaran mentah per fitting dari arsip lengkap",
+    "Dokumen Word artikel dan suplemen yang tersimpan dalam arsip lama",
+    "Dokumen administrasi, bukti pembayaran, dan korespondensi jurnal"
+  ]
+}
