@@ -1,0 +1,21 @@
+# Lingkungan lokal
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Keluaran besar hasil run; distribusikan terpisah dari riwayat Git
+*.zip
+*.joblib
+*.npz
+*.npy
+/Paket_Replikasi_Attrition_5Seed/
+/attrition_notebook4_runs/
+/attrition_notebook5_runs/
+/attrition_notebook6_results/
+/hasil_ringkasan/
+/hasil_sensitivitas/
+/hasil_hybrid.csv
